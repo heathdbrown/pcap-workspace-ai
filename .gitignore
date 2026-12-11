@@ -1,0 +1,6 @@
+# Captures are large and often sensitive; keep them out of git.
+# A case's report and evidence table are the tracked product.
+*.pcap
+*.pcapng
+*.pcap.gz
+*.pcapng.gz
