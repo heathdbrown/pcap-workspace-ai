@@ -1,0 +1,814 @@
+{
+  "dates": [
+    [
+      "2017-11-05",
+      4616
+    ],
+    [
+      "2019-11-18",
+      4412
+    ],
+    [
+      "2020-12-02",
+      4124
+    ],
+    [
+      "2020-11-25",
+      3969
+    ],
+    [
+      "2017-03-03",
+      3893
+    ],
+    [
+      "2019-11-15",
+      2074
+    ],
+    [
+      "2017-06-27",
+      1560
+    ],
+    [
+      "2012-12-11",
+      1508
+    ],
+    [
+      "2020-08-19",
+      1295
+    ],
+    [
+      "2019-10-30",
+      925
+    ],
+    [
+      "2019-12-20",
+      845
+    ],
+    [
+      "2020-10-13",
+      632
+    ],
+    [
+      "2020-10-22",
+      600
+    ],
+    [
+      "2022-11-18",
+      596
+    ],
+    [
+      "2020-01-22",
+      590
+    ],
+    [
+      "2021-06-23",
+      544
+    ],
+    [
+      "2018-02-08",
+      489
+    ],
+    [
+      "2017-05-26",
+      472
+    ],
+    [
+      "2021-05-20",
+      339
+    ],
+    [
+      "2021-05-19",
+      316
+    ],
+    [
+      "2015-09-14",
+      308
+    ],
+    [
+      "2018-02-14",
+      281
+    ],
+    [
+      "2018-04-26",
+      259
+    ],
+    [
+      "2022-11-14",
+      255
+    ],
+    [
+      "2021-01-27",
+      251
+    ],
+    [
+      "2018-06-01",
+      245
+    ],
+    [
+      "2021-06-07",
+      235
+    ],
+    [
+      "2022-11-09",
+      234
+    ],
+    [
+      "2019-05-09",
+      193
+    ],
+    [
+      "2017-06-19",
+      179
+    ],
+    [
+      "2022-05-20",
+      177
+    ],
+    [
+      "2017-12-17",
+      164
+    ],
+    [
+      "2020-03-26",
+      164
+    ],
+    [
+      "2019-11-20",
+      136
+    ],
+    [
+      "2020-03-25",
+      129
+    ],
+    [
+      "2018-08-21",
+      128
+    ],
+    [
+      "2016-04-10",
+      111
+    ],
+    [
+      "2016-05-18",
+      83
+    ],
+    [
+      "2020-09-02",
+      78
+    ],
+    [
+      "2020-06-18",
+      75
+    ]
+  ],
+  "hours": [
+    [
+      "2017-11-05 19",
+      4616
+    ],
+    [
+      "2020-12-02 16",
+      4124
+    ],
+    [
+      "2020-11-25 16",
+      3969
+    ],
+    [
+      "2019-11-18 21",
+      2571
+    ],
+    [
+      "2017-03-03 20",
+      2173
+    ],
+    [
+      "2019-11-15 15",
+      2071
+    ],
+    [
+      "2019-11-18 16",
+      1841
+    ],
+    [
+      "2017-03-03 19",
+      1720
+    ],
+    [
+      "2012-12-11 19",
+      1508
+    ],
+    [
+      "2020-08-19 10",
+      1295
+    ],
+    [
+      "2017-06-27 14",
+      1054
+    ],
+    [
+      "2019-10-30 11",
+      797
+    ],
+    [
+      "2020-10-13 16",
+      632
+    ],
+    [
+      "2019-12-20 11",
+      628
+    ],
+    [
+      "2022-11-18 12",
+      596
+    ],
+    [
+      "2017-06-27 11",
+      506
+    ],
+    [
+      "2021-06-23 14",
+      505
+    ],
+    [
+      "2018-02-08 16",
+      489
+    ],
+    [
+      "2017-05-26 13",
+      472
+    ],
+    [
+      "2020-10-22 12",
+      421
+    ],
+    [
+      "2020-01-22 13",
+      394
+    ],
+    [
+      "2021-05-20 13",
+      339
+    ],
+    [
+      "2021-05-19 07",
+      316
+    ],
+    [
+      "2015-09-14 12",
+      308
+    ],
+    [
+      "2018-04-26 12",
+      259
+    ],
+    [
+      "2022-11-14 20",
+      255
+    ],
+    [
+      "2021-01-27 10",
+      251
+    ],
+    [
+      "2018-06-01 16",
+      245
+    ],
+    [
+      "2022-11-09 20",
+      234
+    ],
+    [
+      "2019-12-20 14",
+      217
+    ]
+  ],
+  "time_backsteps": 97,
+  "ethertypes": [
+    [
+      "0x800",
+      14499
+    ],
+    [
+      "0x8100",
+      11803
+    ],
+    [
+      "0x86dd",
+      8320
+    ],
+    [
+      "no-ether",
+      2225
+    ],
+    [
+      "0x8847",
+      724
+    ],
+    [
+      "0x9000",
+      297
+    ],
+    [
+      "0x806",
+      152
+    ],
+    [
+      "0x88cc",
+      71
+    ],
+    [
+      "0x88e1",
+      28
+    ],
+    [
+      "0x8809",
+      11
+    ]
+  ],
+  "undissected": [
+    [
+      [
+        "Ether",
+        "Ether / 802.1q 00:21:1b:ae:31:99 > 01:00:0c:cc:cc:cd (0x32) "
+      ],
+      1501
+    ],
+    [
+      [
+        "Ether",
+        "Ether / 802.1q 00:0a:8a:a1:5a:9a > 01:00:0c:cc:cc:cd (0x32) "
+      ],
+      536
+    ],
+    [
+      [
+        "MPacketPreamble",
+        "MPacketPreamble / 802.3 00:25:45:60:17:c0 > 01:80:c2:00:00:1"
+      ],
+      446
+    ],
+    [
+      [
+        "Ether",
+        "c2:3c:19:6c:00:01 > c2:3d:19:6c:00:01 (MPLS) / Raw"
+      ],
+      390
+    ],
+    [
+      [
+        "Ether",
+        "c2:3d:19:6c:00:01 > c2:3c:19:6c:00:01 (MPLS) / Raw"
+      ],
+      334
+    ],
+    [
+      [
+        "MPacketPreamble",
+        "MPacketPreamble / 802.3 00:16:47:df:e7:84 > 01:80:c2:00:00:0"
+      ],
+      239
+    ],
+    [
+      [
+        "Dot3",
+        "802.3 00:0a:8a:a1:5a:9a > 01:80:c2:00:00:00 / LLC / STP / Ra"
+      ],
+      168
+    ],
+    [
+      [
+        "Dot3",
+        "802.3 00:0a:8a:a1:5a:9a > 01:00:0c:cc:cc:cd / LLC / SNAP / S"
+      ],
+      168
+    ],
+    [
+      [
+        "MPacketPreamble",
+        "MPacketPreamble / 802.3 00:15:62:6a:fe:f0 > 01:80:c2:00:00:1"
+      ],
+      118
+    ],
+    [
+      [
+        "MPacketPreamble",
+        "MPacketPreamble / 802.3 00:1e:7a:79:3f:11 > 01:80:c2:00:00:1"
+      ],
+      114
+    ],
+    [
+      [
+        "MPacketPreamble",
+        "MPacketPreamble / 00:16:47:df:e7:97 > 00:16:47:df:e7:97 (0x9"
+      ],
+      74
+    ],
+    [
+      [
+        "Ether",
+        "c2:3d:19:6c:00:01 > c2:3d:19:6c:00:01 (0x9000) / Raw"
+      ],
+      62
+    ]
+  ],
+  "low_ports": [
+    [
+      7078,
+      4395
+    ],
+    [
+      1303,
+      3368
+    ],
+    [
+      5690,
+      2067
+    ],
+    [
+      53,
+      1827
+    ],
+    [
+      123,
+      1213
+    ],
+    [
+      631,
+      1183
+    ],
+    [
+      3222,
+      777
+    ],
+    [
+      2029,
+      607
+    ],
+    [
+      22,
+      598
+    ],
+    [
+      6514,
+      580
+    ],
+    [
+      443,
+      497
+    ],
+    [
+      179,
+      493
+    ],
+    [
+      3785,
+      472
+    ],
+    [
+      43,
+      459
+    ],
+    [
+      5353,
+      396
+    ],
+    [
+      8080,
+      386
+    ],
+    [
+      646,
+      366
+    ],
+    [
+      1030,
+      366
+    ],
+    [
+      19,
+      363
+    ],
+    [
+      514,
+      351
+    ],
+    [
+      21,
+      341
+    ],
+    [
+      1985,
+      338
+    ],
+    [
+      500,
+      274
+    ],
+    [
+      80,
+      271
+    ],
+    [
+      4789,
+      206
+    ]
+  ],
+  "http_requests": [
+    [
+      "OPTIONS * RTSP/1.0",
+      53
+    ],
+    [
+      "POST /ipp/print HTTP/1.1",
+      19
+    ],
+    [
+      "GET / HTTP/1.1",
+      8
+    ],
+    [
+      "POST / HTTP/1.0",
+      8
+    ],
+    [
+      "GET http://ip.webernetz.net/ HTTP/1.1",
+      4
+    ],
+    [
+      "GET /favicon.ico HTTP/1.1",
+      2
+    ],
+    [
+      "GET /.well-known/acme-challenge/ZQRT3eFTyWapUdhLzQvGe9xN95kRfNmeY4IR2cmDXys HTTP/1.1",
+      2
+    ],
+    [
+      "GET /.well-known/acme-challenge/eyzrUbGV9NbEqJLN7cRzBf511d4GRM4SIKtcb8KEN5s HTTP/1.1",
+      2
+    ],
+    [
+      "HEAD / HTTP/1.0",
+      1
+    ],
+    [
+      "POST /auth-setup RTSP/1.0",
+      1
+    ],
+    [
+      "GET_PARAMETER rtsp://192.168.7.12/4417516900950493711 RTSP/1.0",
+      1
+    ],
+    [
+      "GET /ctrl-int/1/setproperty?dmcp.device-busy=0 HTTP/1.1",
+      1
+    ]
+  ],
+  "http_hosts": [
+    [
+      "NPI025A4D.local:631",
+      19
+    ],
+    [
+      "ip.webernetz.net",
+      15
+    ],
+    [
+      "ocsp.int-x3.letsencrypt.org:80",
+      8
+    ],
+    [
+      "Johannes-ei-Patt.local.",
+      2
+    ],
+    [
+      "random.weberlab.de",
+      2
+    ],
+    [
+      "random46.weberlab.de",
+      2
+    ],
+    [
+      "blog.webernetz.net",
+      1
+    ],
+    [
+      "sshfp.net",
+      1
+    ],
+    [
+      "keyserver.ubuntu.com:11371",
+      1
+    ],
+    [
+      "netsec.blog",
+      1
+    ]
+  ],
+  "user_agents": [
+    [
+      "AirPlay/352.17.1",
+      55
+    ],
+    [
+      "CUPS/2.3.0 (iOS 13.6.1; iPhone10,4) IPP/2.0",
+      19
+    ],
+    [
+      "Mozilla/5.0 (Windows NT 6.1; WOW64; rv:26.0) Gecko/20100101 Firefox/26.0",
+      5
+    ],
+    [
+      "Mozilla/5.0 (compatible; Let's Encrypt validation server; +https://www.letsencrypt.org)",
+      5
+    ],
+    [
+      "Mozilla/5.0 (Windows; U; Windows NT 5.1; en-US; rv:1.8.1.2) Gecko/20070219 Firefox/2.0.0.2",
+      3
+    ],
+    [
+      "Mozilla/5.0 (Windows NT 6.1; rv:59.0) Gecko/20100101 Firefox/59.0",
+      2
+    ],
+    [
+      "Mozilla/5.0 (iPhone; CPU iPhone OS 12_2 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/12.1 Mobile/15E148 Safari/604.1",
+      2
+    ],
+    [
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/107.0.0.0 Safari/537.36 Edg/107.0.1418.56",
+      2
+    ],
+    [
+      "HTTPing v1.5.8",
+      1
+    ],
+    [
+      "Lynx/2.8.9dev.16 libwww-FM/2.14 SSL-MM/1.4.1 GNUTLS/3.5.17",
+      1
+    ],
+    [
+      "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.96 Safari/537.36 Edg/88.0.705.50",
+      1
+    ]
+  ],
+  "dns_queries": [
+    [
+      "_homekit._tcp.local",
+      68
+    ],
+    [
+      "blog.webernetz.net",
+      56
+    ],
+    [
+      "many-rrs.weberdns.de",
+      53
+    ],
+    [
+      "iTunes_Ctrl_73F532408528F239._dacp._tcp.local",
+      52
+    ],
+    [
+      "weberdns.de",
+      45
+    ],
+    [
+      "router1.weberlab.de",
+      42
+    ],
+    [
+      "whois.ripe.net",
+      32
+    ],
+    [
+      "netsec.blog",
+      24
+    ],
+    [
+      "pa.weberdns.de",
+      20
+    ],
+    [
+      "Johannes-ei-Patt.local",
+      19
+    ],
+    [
+      "ntp3-legacy-ip.weberlab.de",
+      18
+    ],
+    [
+      "32aaaa-long.weberdns.de",
+      17
+    ],
+    [
+      "weberlab.de",
+      16
+    ],
+    [
+      "32dual.weberdns.de",
+      16
+    ],
+    [
+      "32dual-long.weberdns.de",
+      16
+    ],
+    [
+      "0.debian.pool.ntp.org",
+      16
+    ],
+    [
+      "1.debian.pool.ntp.org",
+      16
+    ],
+    [
+      "pi01-test1.weberlab.de",
+      16
+    ],
+    [
+      "pi01-test1",
+      16
+    ],
+    [
+      "ntp3.weberlab.de",
+      16
+    ],
+    [
+      "64a.weberdns.de",
+      15
+    ],
+    [
+      "64aaaa.weberdns.de",
+      15
+    ],
+    [
+      "64dual.weberdns.de",
+      15
+    ],
+    [
+      "_raop._tcp.local",
+      14
+    ],
+    [
+      "32aaaa.weberdns.de",
+      14
+    ]
+  ],
+  "tls_sni": [
+    [
+      "\u0018\u0000\u0019\u0000\u0017",
+      5
+    ],
+    [
+      "\u001d\u0000\u0017\u0000\u0018",
+      1
+    ]
+  ],
+  "dhcp_hostnames": [],
+  "plaintext_apps": {
+    "smtp": {
+      "packets": 37,
+      "samples": [
+        "220 mail.webertest.net ESMTP  ",
+        "HELO localhost.localdomain  ",
+        "250 mail.webertest.net  ",
+        "MAIL FROM: <>  ",
+        "250 sender <> ok  ",
+        "RCPT TO: <johannes@webertest.net>  "
+      ]
+    },
+    "ssh": {
+      "packets": 369,
+      "samples": [
+        "SSH-2.0-OpenSSH_7.2p2 Ubuntu-4ubuntu2.1  ",
+        "SSH-2.0-Cisco-1.25 ",
+        "\u0000\u0000\u00054\u0005\u0014i\u008ay{\u00e7\u00bbTa|\u001e\u00be\u00c8G K\u00ca\u0000\u0000\u0000\u00c4curve25519-sha256@libssh.org,ecdh-sha2-nistp256,ecdh-sha2-nistp384,ecdh-sh",
+        "\u0000\u0000\u0000\u0096chacha20-poly1305@openssh.com,aes128-ctr,aes192-ctr,aes256-ctr,aes128-gcm@openssh.com,aes256-gcm",
+        "hmac-sha1\u0000\u0000\u0000\u00d5umac-64-etm@openssh.com,umac-128-etm@openssh.com,hmac-sha2-256-etm@openssh.com,hmac-sha",
+        "\u0000\u0000\u0001T\u0005\u00142\u00bd2\u00d70\u0090-\u00ea\u00c2\te\u00c7\u00a5(\u0014\u00ac\u0000\u0000\u0000Ydiffie-hellman-group-exchange-sha1,diffie-hellman-group14-sha1,diffie-hell"
+      ]
+    },
+    "telnet": {
+      "packets": 127,
+      "samples": [
+        "\u00ff\u00fd\u0003\u00ff\u00fb \u00ff\u00fb\u001f\u00ff\u00fb!",
+        "\u00ff\u00fb\u0001\u00ff\u00fb\u0003\u00ff\u00fd\u0018\u00ff\u00fd\u001f",
+        "\u00ff\u00fd\u0001",
+        "\u00ff\u00fc\u0018",
+        "\u00ff\u00fa\u001f\u0000P\u0000\u0018\u00ff\u00f0",
+        "    User Access Verification    Username: "
+      ]
+    },
+    "ftp": {
+      "packets": 236,
+      "samples": [
+        "220 ::ffff:5.35.226.136 FTP server ready  ",
+        "USER ftp1119456-nureintest  ",
+        "\u0000\u0000\u0000\u0000\u0000\u0000",
+        "331 Password required for ftp1119456-nureintest  ",
+        "PASS 98fDMjEHP6kV0D62WhK1  ",
+        "\u0000\u0000\u0000\u0000\u0000\u0000"
+      ]
+    }
+  }
+}
